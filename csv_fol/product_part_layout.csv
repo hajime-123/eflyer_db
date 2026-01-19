@@ -1,0 +1,6 @@
+id,category_id,data_start_pos,data_length,valid_from,is_active
+1,1,0,2,2025/12/30 15:59,TRUE
+2,2,2,2,2025/12/30 15:59,TRUE
+3,3,4,2,2025/12/30 15:59,TRUE
+4,4,6,2,2025/12/30 15:59,TRUE
+5,5,8,2,2025/12/30 15:59,TRUE

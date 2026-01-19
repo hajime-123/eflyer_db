@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  postgres:
+    build: .
+    container_name: eflyer_db
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: eflyer_db
+      POSTGRES_USER: kumitate
+      POSTGRES_PASSWORD: kumitate
+    volumes:
+      - ./data:/var/lib/postgresql/data   # 永続化
+      - ./init:/docker-entrypoint-initdb.d
+    restart: unless-stopped

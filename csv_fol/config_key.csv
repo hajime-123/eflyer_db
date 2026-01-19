@@ -1,0 +1,5 @@
+id,key_name,value_type
+1,display_position,enum
+2,display_color,enum
+3,rfid,string
+4,threshold,number
